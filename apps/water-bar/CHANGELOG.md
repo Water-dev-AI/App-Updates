@@ -1,5 +1,12 @@
 # CHANGELOG — Water Bar
 
+## 1.4.5 (build 28) — 2026-11-29
+
+- macOS 27: sửa lỗi thu gọn mà icon bên trái vạch │ (vd BetterDisplay, Water Data Mirror) vẫn hiện khi thanh menu thiếu chỗ. Bản 1.4.4 ghi nhớ sai mọi app là "bên phải"; giờ chỉ ghi nhớ khi đọc được vị trí thật, và làm mới trí nhớ (vài lần thu gọn đầu có thể chưa ẩn hết khi │ nằm trong », cho tới khi Water Bar thấy lại vị trí thật).
+- Cập nhật tự động bật sẵn: tự kiểm tra và **tự cài bản mới** (cài khi thoát/mở lại app). Tắt được trong Cài đặt (ô "Tự kiểm tra cập nhật", "Tự cài bản mới").
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/download/water-bar-v1.4.5/water-bar-1.4.5.zip
+
 ## 1.4.4 (build 27) — 2026-11-28
 
 - macOS 27: sửa lỗi bấm 💧 mà không thu gọn được khi thanh menu thiếu chỗ. Lúc đó macOS dồn cả vạch │ vào nút », Water Bar không đọc được vị trí │. Giờ Water Bar vẫn thu gọn: icon đang hiện trên thanh menu được giữ, icon nằm trong » ẩn/hiện theo vị trí đã nhớ (bên trái │ thì ẩn).

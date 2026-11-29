@@ -5,6 +5,22 @@
   <channel>
     <title>Water Bar</title>
     <item>
+      <title>Version 1.4.5</title>
+      <pubDate>Sun, 29 Nov 2026 20:09:14 +0700</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>1.4.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>macOS 27: sửa lỗi thu gọn mà icon bên trái vạch │ (vd BetterDisplay, Water Data Mirror) vẫn hiện khi thanh menu thiếu chỗ. Bản 1.4.4 ghi nhớ sai mọi app là "bên phải"; giờ chỉ ghi nhớ khi đọc được vị trí thật, và làm mới trí nhớ (vài lần thu gọn đầu có thể chưa ẩn hết khi │ nằm trong », cho tới khi Water Bar thấy lại vị trí thật).</li>
+<li>Cập nhật tự động bật sẵn: tự kiểm tra và <strong>tự cài bản mới</strong> (cài khi thoát/mở lại app). Tắt được trong Cài đặt (ô "Tự kiểm tra cập nhật", "Tự cài bản mới").</li>
+</ul>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-bar-v1.4.5/water-bar-1.4.5.zip"
+        length="2837609"
+        type="application/octet-stream"
+        sparkle:edSignature="2kDcZfEXYSughG/g1g1hUBlssZQvWLGsSB4k41U4NOK4SEvkqhiIIjZFlA2B3jZhRbE4II0MbSI5At+WEsXfCQ=="/>
+    </item>
+    <item>
       <title>Version 1.4.4</title>
       <pubDate>Sat, 28 Nov 2026 19:47:20 +0700</pubDate>
       <sparkle:version>27</sparkle:version>
