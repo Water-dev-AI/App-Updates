@@ -1,5 +1,13 @@
 # CHANGELOG — WATER WINDOW RESTORE
 
+## 0.1.3 (build 4) — 2026-11-29
+
+- Mặc định bật tự động cập nhật (tắt được trong bảng luật: "Tự kiểm tra cập nhật", "Tự cài bản mới").
+- Menu bar có nút nhanh "Thêm “app đang dùng” (vị trí hiện tại)" — hoặc "Cập nhật vị trí…" nếu app đã có luật.
+- ⌘W đóng được cửa sổ bảng luật (thêm menu chính: ⌘W, ⌘Q, ⌘H, ⌘M, cắt/chép/dán).
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/download/water-window-restore-v0.1.3/water-window-restore-0.1.3.zip
+
 ## 0.1.2 (build 3) — 2026-11-28
 
 - Kích thước mặc định của luật mới là "Giữ nguyên cỡ" (trước là Full). Luật đã có giữ nguyên như cũ.
