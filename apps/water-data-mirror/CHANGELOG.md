@@ -1,5 +1,13 @@
 # CHANGELOG — Water Data Mirror
 
+## 1.8.1 (21) — 2026-11-29
+
+- Sửa lỗi task dừng mãi với **rsync mã 23 — `unlinkat: Directory not empty`** khi một mục ở nguồn đổi loại **thư mục ↔ file** (vd thư mục thành file cùng tên) trong khi thư mục ở đích còn chứa folder lịch sử `-deleted`/`-older`. App giờ chuyển nguyên mục cũ ở đích vào `<đích>/.water-data-mirror-conflicts/<thời-gian-UTC>/<đường-dẫn>` rồi tự chạy lại lượt: **không xoá gì**, lịch sử bên trong được giữ nguyên, nguồn không bị ghi. Nhật ký ghi rõ mục đã chuyển; thư mục xung đột được bảo vệ khỏi lượt dọn mirror.
+- Chữ báo lỗi trong Cài đặt **chọn/copy được**, có nút **Sao chép**; menu bar có **Sao chép lỗi**.
+- Mặc định bật tự động cập nhật (tắt được trong Cài đặt): app tự kiểm tra mỗi ngày và **tự tải + cài bản mới** khi thoát app/lần mở sau. Cài đặt có thêm công tắc **Tự cài bản mới**. Người đã cài bản cũ được bật một lần khi lên bản này; tắt rồi thì giữ nguyên lựa chọn.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/download/water-data-mirror-v1.8.1/water-data-mirror-1.8.1.zip
+
 ## 1.8.0 (20) — 2026-11-27
 
 - Thêm option mỗi task **Không đồng bộ trong khung giờ** (vd 9:00–17:00, hỗ trợ khung qua nửa đêm như 22:00–06:00). Trong khung giờ đó mọi lượt tự động (realtime, mỗi X giờ, giờ cố định, idle, khởi động app) bị hoãn; hết khung giờ app chạy bù **một lượt** nếu có lượt bị hoãn. Nút **Đồng bộ ngay** vẫn chạy bình thường.

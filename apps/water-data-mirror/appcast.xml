@@ -5,6 +5,23 @@
   <channel>
     <title>Water Data Mirror</title>
     <item>
+      <title>Version 1.8.1</title>
+      <pubDate>Sun, 29 Nov 2026 10:10:24 +0700</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Sửa lỗi task dừng mãi với <strong>rsync mã 23 — <code>unlinkat: Directory not empty</code></strong> khi một mục ở nguồn đổi loại <strong>thư mục ↔ file</strong> (vd thư mục thành file cùng tên) trong khi thư mục ở đích còn chứa folder lịch sử <code>-deleted</code>/<code>-older</code>. App giờ chuyển nguyên mục cũ ở đích vào <code>&lt;đích&gt;/.water-data-mirror-conflicts/&lt;thời-gian-UTC&gt;/&lt;đường-dẫn&gt;</code> rồi tự chạy lại lượt: <strong>không xoá gì</strong>, lịch sử bên trong được giữ nguyên, nguồn không bị ghi. Nhật ký ghi rõ mục đã chuyển; thư mục xung đột được bảo vệ khỏi lượt dọn mirror.</li>
+<li>Chữ báo lỗi trong Cài đặt <strong>chọn/copy được</strong>, có nút <strong>Sao chép</strong>; menu bar có <strong>Sao chép lỗi</strong>.</li>
+<li>Mặc định bật tự động cập nhật (tắt được trong Cài đặt): app tự kiểm tra mỗi ngày và <strong>tự tải + cài bản mới</strong> khi thoát app/lần mở sau. Cài đặt có thêm công tắc <strong>Tự cài bản mới</strong>. Người đã cài bản cũ được bật một lần khi lên bản này; tắt rồi thì giữ nguyên lựa chọn.</li>
+</ul>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-data-mirror-v1.8.1/water-data-mirror-1.8.1.zip"
+        length="4043857"
+        type="application/octet-stream"
+        sparkle:edSignature="V+sHsc531dK10cEmtr1m0SE39EYPpu6PG7J58D/pTBn7s5iq0GO8aCWvciCtueXU0RVQMOW74MKsZKOXNePqAg=="/>
+    </item>
+    <item>
       <title>Version 1.8.0</title>
       <pubDate>Fri, 27 Nov 2026 18:31:22 +0700</pubDate>
       <sparkle:version>20</sparkle:version>
