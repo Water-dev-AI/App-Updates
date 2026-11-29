@@ -1,5 +1,13 @@
 # CHANGELOG — WATER IMAGE GENERATOR
 
+## 2.13.0 (build 49) — 2026-11-29
+
+- **Prompt mặc định thêm luật bắt buộc che mờ nội dung nhạy cảm:** nội tạng, máu, vết thương, thi thể, cảnh tai nạn hoặc bạo lực phải làm mờ mạnh đúng vùng đó (chỉ còn gợi hình, không thấy chi tiết); mặt nạn nhân (người bị hại, bị thương, tử vong, trẻ em trong vụ việc) phải che mờ, không nhận dạng được. Prompt sửa ảnh cũng giữ/che mờ các vùng này. Luật cờ Trung Quốc được viết gọn lại (nội dung không đổi).
+- Máy đang dùng prompt mặc định được tự cập nhật. Máy có prompt **tự sửa**: luật che mờ được nối thêm vào cuối prompt một lần (có sao lưu bản cũ), và app hỏi có muốn dùng prompt mặc định mới không.
+- **Tự động cập nhật bật sẵn:** thêm ô **Tự cài bản mới** cạnh **Tự kiểm tra cập nhật**, cả hai mặc định bật (máy đã cài được bật một lần). App tự tải bản mới và cài khi thoát app, không cắt ngang lô đang chạy. Bỏ tick để tắt; lựa chọn được giữ.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/tag/water-image-generator-v2.13.0
+
 ## 2.12.6 (build 48) — 2026-11-28
 
 - **Sửa tiếp lỗi Gemini chỉ giữ dòng đầu prompt.** Log 2.12.5 cho thấy app nhập đủ prompt (4 595/4 595 ký tự) nhưng nửa giây sau ô nhập Gemini tự dựng lại nội dung và chỉ còn dòng đầu (49 ký tự), nên shot đi Gemini không bao giờ gửi được. Nay app thử lần lượt nhiều cách nhập, mỗi cách chờ rồi kiểm lại: nhập thường → nhập qua bộ soạn thảo của Gemini → dựng từng đoạn → gõ từng dòng → cuối cùng gộp prompt thành **một dòng** (Gemini luôn giữ dòng đầu). Cách nào chạy được sẽ được dùng trước cho các shot sau.

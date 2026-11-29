@@ -5,6 +5,23 @@
   <channel>
     <title>WATER IMAGE GENERATOR (macOS 12+)</title>
     <item>
+      <title>Version 2.13.0</title>
+      <pubDate>Sun, 29 Nov 2026 18:21:06 +0700</pubDate>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>2.13.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><strong>Prompt mặc định thêm luật bắt buộc che mờ nội dung nhạy cảm:</strong> nội tạng, máu, vết thương, thi thể, cảnh tai nạn hoặc bạo lực phải làm mờ mạnh đúng vùng đó (chỉ còn gợi hình, không thấy chi tiết); mặt nạn nhân (người bị hại, bị thương, tử vong, trẻ em trong vụ việc) phải che mờ, không nhận dạng được. Prompt sửa ảnh cũng giữ/che mờ các vùng này. Luật cờ Trung Quốc được viết gọn lại (nội dung không đổi).</li>
+<li>Máy đang dùng prompt mặc định được tự cập nhật. Máy có prompt <strong>tự sửa</strong>: luật che mờ được nối thêm vào cuối prompt một lần (có sao lưu bản cũ), và app hỏi có muốn dùng prompt mặc định mới không.</li>
+<li><strong>Tự động cập nhật bật sẵn:</strong> thêm ô <strong>Tự cài bản mới</strong> cạnh <strong>Tự kiểm tra cập nhật</strong>, cả hai mặc định bật (máy đã cài được bật một lần). App tự tải bản mới và cài khi thoát app, không cắt ngang lô đang chạy. Bỏ tick để tắt; lựa chọn được giữ.</li>
+</ul>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-image-generator-v2.13.0/water-image-generator-macos12-2.13.0.zip"
+        length="4286472"
+        type="application/octet-stream"
+        sparkle:edSignature="+5pPq5g+UIi83MjdzfmpBu5zKc+xwOo42rBS1b2uo161Ln2jTS7BFZsp3Qk4A924qScZALtqc+ETmHcRiTzRCg=="/>
+    </item>
+    <item>
       <title>Version 2.12.6</title>
       <pubDate>Sat, 28 Nov 2026 17:48:29 +0700</pubDate>
       <sparkle:version>48</sparkle:version>
