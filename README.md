@@ -57,3 +57,4 @@ thư mục `GitHub-Backup/App-Updates/`. Script và hướng dẫn: `tools/googl
 | [simglobe-business](apps/simglobe-business/) | macOS 14+ (Apple Silicon + Intel) | 1.2.0 (4) | Sparkle 2 |
 | [water-fcp-backport](apps/water-fcp-backport/) | macOS 12+ (Intel + Apple Silicon) | 0.1.6 (7) | Sparkle 2 |
 | [water-window-restore](apps/water-window-restore/) | macOS 13+ (Apple Silicon) | 0.1.3 (4) | Sparkle 2 |
+| [muaesim-in](apps/muaesim-in/) | macOS 14+ (Apple Silicon + Intel) | 1.1.0 (101) | Sparkle 2 |

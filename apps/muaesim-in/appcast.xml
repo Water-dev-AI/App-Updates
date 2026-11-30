@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sparkle appcast cho MUAESIM In. Bản mới nhất đặt TRÊN CÙNG. Được cập nhật tự động bởi
+     GitHub Actions của repo Claude-Project-all (projects/muaesim-in). Không sửa tay chữ ký/length. -->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>MUAESIM In</title>
+    <item>
+      <title>Version 1.1.0</title>
+      <pubDate>Mon, 30 Nov 2026 16:11:25 +0700</pubDate>
+      <sparkle:version>101</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><strong>Cập nhật một chạm</strong> (Sparkle 2): mục <strong>Kiểm tra cập nhật…</strong> trên menu và trong Cài đặt. Mặc định <strong>tự kiểm tra mỗi ngày và tự tải + cài bản mới</strong> khi thoát app / lần mở sau; tắt được trong Cài đặt (<strong>Tự kiểm tra cập nhật</strong>, <strong>Tự cài bản mới</strong>).</li>
+<li>Icon app mới SIMGLOBE.</li>
+<li>Cài đặt hiện số phiên bản. Cập nhật chỉ thay app; không đụng máy in / preset đã chọn và nhật ký in.</li>
+</ul>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/muaesim-in-v1.1.0/muaesim-in-1.1.0.zip"
+        length="2511856"
+        type="application/octet-stream"
+        sparkle:edSignature="7QMzVE6x9QEP7hngH59YsOpWFhy5iObevW2Y+ioKLU1dIe65CuDEpycauWuVkinqeNWQDFXgW7DCyWLXwBkNCw=="/>
+    </item>
+  </channel>
+</rss>
