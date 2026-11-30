@@ -5,6 +5,22 @@
   <channel>
     <title>MUAESIM In</title>
     <item>
+      <title>Version 1.1.1</title>
+      <pubDate>Mon, 30 Nov 2026 21:39:02 +0700</pubDate>
+      <sparkle:version>102</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Mỗi loại giấy có thêm <strong>Khổ giấy</strong> (theo preset / máy, <strong>đúng khổ file PDF</strong>, hoặc khổ máy in hỗ trợ như A6), <strong>Xoay trang</strong> (Không / Phải 90° / Trái 90° / 180°) và <strong>Tỉ lệ</strong> (Theo % — vd 96% — hoặc Vừa trang). Preset macOS không lưu khổ giấy / hướng / tỉ lệ nên trước đây tờ eSIM A6 ngang in ra bị dọc.</li>
+<li>App tự xoay / co giãn PDF trước khi gửi máy in; dòng lệnh xem trước ghi rõ phần app làm. In thử cũng áp dụng.</li>
+</ul>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/muaesim-in-v1.1.1/muaesim-in-1.1.1.zip"
+        length="2563317"
+        type="application/octet-stream"
+        sparkle:edSignature="e31A1wdXTv69OYd1hcEDlKMdCEfDgPiG5J8clnc0gphdSegFhQoiqufU8nuMoWd8MSE76s80RII2i4VH7rkXCw=="/>
+    </item>
+    <item>
       <title>Version 1.1.0</title>
       <pubDate>Mon, 30 Nov 2026 16:11:25 +0700</pubDate>
       <sparkle:version>101</sparkle:version>
