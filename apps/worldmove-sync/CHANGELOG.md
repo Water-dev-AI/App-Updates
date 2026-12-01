@@ -1,5 +1,16 @@
 # CHANGELOG — WorldMove Sync
 
+## [1.24.0] - 2026-12-01
+
+### Added
+
+- **Bill THẾ GIỚI bỏ chữ "Vietnam" trong tên gói:** PDF bill tài khoản THẾ GIỚI tự bỏ mục tên nước khỏi cột tên gói, ví dụ "singapore, malaysia, thailand, vietnam, 3 days, 3gb/day" → "singapore, malaysia, thailand, 3 days, 3gb/day" (chữ dồn sát). Mặc định bỏ Vietnam / Viet Nam / Việt Nam / 越南, không phân biệt hoa thường, chỉ bỏ mục khớp nguyên văn (không đụng chữ nằm trong từ khác). Bill VIỆT NAM giữ nguyên.
+- Lưu cả hai bản: file tên chuẩn là bản đã bỏ chữ, bản gốc thêm hậu tố " - GOC". Không có ô nào cần bỏ thì chỉ xuất một bản như cũ.
+- Cài đặt bill THẾ GIỚI có công tắc và ô danh sách chữ cần bỏ. Chỉ sửa trên PDF trong app, không đổi dữ liệu FastMove, vẫn chỉ đọc Google.
+- **Tự cập nhật bật sẵn:** app tự kiểm tra và tự cài bản mới (thêm ô "Tự cài bản mới" trong Cài đặt chung, tắt được và giữ lựa chọn). Người đang dùng bản cũ được bật cả hai một lần.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/download/worldmove-sync-v1.24.0/worldmove-sync-1.24.0.zip
+
 ## [1.23.1] - 2026-11-23
 
 ### Changed

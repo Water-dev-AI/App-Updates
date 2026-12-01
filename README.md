@@ -52,7 +52,7 @@ thư mục `GitHub-Backup/App-Updates/`. Script và hướng dẫn: `tools/googl
 | [water-image-generator](apps/water-image-generator/) | macOS 14+ và bản macOS 12+ (Apple Silicon + Intel) | 2.13.0 (49) | Sparkle 2 |
 | [water-tool-autopublisher](apps/water-tool-autopublisher/) | macOS 13+ (Apple Silicon + Intel) | 2.10.1 (46) | Sparkle 2 |
 | [helium-bookmark-sync](apps/helium-bookmark-sync/) | Extension Helium/Chromium (macOS, Linux) | 1.1.0 | updater.sh + latest.json |
-| [worldmove-sync](apps/worldmove-sync/) | macOS 14+ (Apple Silicon) | 1.23.1 (120) | Sparkle 2 |
+| [worldmove-sync](apps/worldmove-sync/) | macOS 14+ (Apple Silicon) | 1.24.0 (121) | Sparkle 2 |
 | [water-bar](apps/water-bar/) | macOS 13+ (Universal) | 1.4.5 (28) | Sparkle 2 |
 | [simglobe-business](apps/simglobe-business/) | macOS 14+ (Apple Silicon + Intel) | 1.2.0 (4) | Sparkle 2 |
 | [water-fcp-backport](apps/water-fcp-backport/) | macOS 12+ (Intel + Apple Silicon) | 0.1.6 (7) | Sparkle 2 |
