@@ -5,6 +5,30 @@
   <channel>
     <title>WATER FCP BACKPORT</title>
     <item>
+      <title>Version 0.1.7</title>
+      <pubDate>Wed, 02 Dec 2026 19:17:07 +0700</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Ô thả file to ở mục 1: kéo file XML thả vào (hoặc bấm để chọn file).</li>
+<li>Nhớ bản Final Cut của từng máy nhận: gửi cho ai bản nào thì lần sau chọn máy đó app tự chọn lại bản đó;</li>
+</ul>
+<p>  đổi bản rồi gửi thì nhớ bản mới.</p>
+<ul>
+<li>Hộp nhận ghi rõ từng gói: tên file, ngày giờ gửi (và cách đây bao lâu), người gửi, bản FCPXML; gói mới nhất ở trên</li>
+</ul>
+<p>  có nhãn "MỚI NHẤT", cảnh báo khi hai gói cùng tên file. Mỗi gói có nút "Nhận gói này" / "Xoá" riêng.</p>
+<ul>
+<li>Mặc định bật tự động cập nhật (tắt được ở mục "Cập nhật" trong app).</li>
+</ul>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-fcp-backport-v0.1.7/water-fcp-backport-0.1.7.zip"
+        length="3193271"
+        type="application/octet-stream"
+        sparkle:edSignature="EpMHtyryQ5cGZfepd3hKJWlmNDVBfqp1qFKQ/RGOTLtjugwnUOjjY32IfGwkC050felpckrU+QhyMddUasGmCQ=="/>
+    </item>
+    <item>
       <title>Version 0.1.6</title>
       <pubDate>Thu, 26 Nov 2026 10:05:41 +0700</pubDate>
       <sparkle:version>7</sparkle:version>

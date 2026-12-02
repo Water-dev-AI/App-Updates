@@ -1,5 +1,16 @@
 # CHANGELOG — WATER FCP BACKPORT
 
+## 0.1.7 (build 8) — 2026-12-02
+
+- Ô thả file to ở mục 1: kéo file XML thả vào (hoặc bấm để chọn file).
+- Nhớ bản Final Cut của từng máy nhận: gửi cho ai bản nào thì lần sau chọn máy đó app tự chọn lại bản đó;
+  đổi bản rồi gửi thì nhớ bản mới.
+- Hộp nhận ghi rõ từng gói: tên file, ngày giờ gửi (và cách đây bao lâu), người gửi, bản FCPXML; gói mới nhất ở trên
+  có nhãn "MỚI NHẤT", cảnh báo khi hai gói cùng tên file. Mỗi gói có nút "Nhận gói này" / "Xoá" riêng.
+- Mặc định bật tự động cập nhật (tắt được ở mục "Cập nhật" trong app).
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/download/water-fcp-backport-v0.1.7/water-fcp-backport-0.1.7.zip
+
 ## 0.1.6 (build 7) — 2026-11-26
 
 - Gửi thẳng qua mạng: mỗi máy có một **mã bí mật** (mục 4 trong app, nút "Copy mã"). Người gửi "Thêm máy…" bằng mã
