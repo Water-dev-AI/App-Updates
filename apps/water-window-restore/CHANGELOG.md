@@ -1,5 +1,14 @@
 # CHANGELOG — WATER WINDOW RESTORE
 
+## 0.1.4 (build 5) — 2026-12-02
+
+- Sửa lỗi lúc được lúc không "Không chuyển được sang Desktop đích" (Claude, ChatGPT, WhatsApp, Photos, Water Tool
+  Autopublisher…): kéo đủ xa để macOS nhận là đang kéo cửa sổ, thử nhiều điểm nắm trên thanh tiêu đề (bỏ qua nút / ô
+  nhập), chỉ bấm ⌃←/⌃→ khi đã chắc nắm được cửa sổ, và chờ macOS chuyển Desktop xong rồi mới kiểm tra.
+- Thông báo lỗi nói đúng nguyên nhân: không nắm được thanh tiêu đề / phím không chuyển Desktop / cửa sổ không đi theo.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/download/water-window-restore-v0.1.4/water-window-restore-0.1.4.zip
+
 ## 0.1.3 (build 4) — 2026-11-29
 
 - Mặc định bật tự động cập nhật (tắt được trong bảng luật: "Tự kiểm tra cập nhật", "Tự cài bản mới").
