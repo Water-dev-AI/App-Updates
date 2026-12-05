@@ -5,6 +5,24 @@
   <channel>
     <title>Water Data Mirror</title>
     <item>
+      <title>Version 1.8.2</title>
+      <pubDate>Sat, 05 Dec 2026 18:52:17 +0700</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>1.8.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Sửa lỗi <strong>khung giờ không đồng bộ vẫn để lọt lượt đồng bộ</strong> (vd khung 17:00–19:30 mà task vẫn "Đang đồng bộ…"):</li>
+</ul>
+<p>  - Lượt <strong>tự động</strong> bắt đầu trước giờ khung giờ nay <strong>tự dừng</strong> khi vào khung (kiểm mỗi 30 giây) và được <strong>chạy bù một lượt</strong> khi hết khung. rsync dừng an toàn như khi bấm Dừng; lượt bù chạy tiếp phần còn lại.</p>
+<p>  - Lượt <strong>xếp hàng</strong> sau lượt trước và lượt <strong>đang chờ ổ đích</strong> (thử lại 10 phút × 3) cũng bị hoãn khi đang trong khung, chạy bù khi hết khung.</p>
+<p>  - Lượt bấm <strong>Đồng bộ ngay</strong> vẫn chạy bình thường trong khung giờ, không bị dừng.</p>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-data-mirror-v1.8.2/water-data-mirror-1.8.2.zip"
+        length="4049083"
+        type="application/octet-stream"
+        sparkle:edSignature="bGI8aZEvIbr0kl3u8ndPhG8d3i8UF9fgssFUYpH0J/MAxek1kzVpTToqkS0aD+hddg6GlQJULCPPsMAfQi+rAw=="/>
+    </item>
+    <item>
       <title>Version 1.8.1</title>
       <pubDate>Sun, 29 Nov 2026 10:10:24 +0700</pubDate>
       <sparkle:version>21</sparkle:version>
