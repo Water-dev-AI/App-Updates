@@ -1,5 +1,13 @@
 # CHANGELOG — Water Data Mirror
 
+## 1.8.3 (23) — 2026-12-07
+
+- Sửa lỗi **báo "Đang dừng…" nhưng app vẫn chạy nặng CPU**: bước app tự quét toàn bộ nguồn để nhận ra file đổi tên/di chuyển (chạy khi mở app, khi bấm Đồng bộ ngay, hoặc khi chưa có chỉ mục) trước đây không nghe lệnh dừng nên phải quét hết mới dừng. Giờ bấm **Dừng lượt đồng bộ** hoặc vào **khung giờ không đồng bộ** là dừng ngay; chỉ mục cũ giữ nguyên, lượt sau quét lại.
+- Giảm tải CPU khi đồng bộ lâu: biểu tượng menu bar quay 4 hình/giây thay vì 24 (trước đây làm MenuBarAgent và WindowServer tốn nhiều CPU suốt lượt đồng bộ).
+- Nhật ký ghi thời gian của các bước chạy lâu (≥ 5 giây): quét nguồn, chuẩn bị lịch sử, dò file đã xoá, rsync sao chép, lưu lịch sử — để biết lượt đồng bộ chậm ở đâu.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/download/water-data-mirror-v1.8.3/water-data-mirror-1.8.3.zip
+
 ## 1.8.2 (22) — 2026-12-05
 
 - Sửa lỗi **khung giờ không đồng bộ vẫn để lọt lượt đồng bộ** (vd khung 17:00–19:30 mà task vẫn "Đang đồng bộ…"):
