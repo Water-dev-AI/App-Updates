@@ -1,5 +1,21 @@
 # CHANGELOG — WATER WINDOW RESTORE
 
+## 0.1.5 (build 6) — 2026-12-08
+
+- Chuột không còn "chạy qua chạy về, bấm lung tung": tối đa 3 điểm nắm (trước 8 điểm × 2 lượt), chỉ bấm vào chỗ trống
+  trên thanh tiêu đề của đúng cửa sổ đó (bỏ nút, ô nhập, ảnh, ô danh sách…); không tìm được chỗ an toàn thì không bấm.
+  Thử lại chỉ ở đúng điểm đã nắm được.
+- Không còn bị macOS hiểu nhầm là nhấp đúp thanh tiêu đề (= phóng to/thu nhỏ cửa sổ — nguyên nhân cửa sổ bị sai cỡ).
+- Bạn đụng chuột giữa chừng → app dừng thao tác chuột ngay, không bấm tiếp, không kéo con trỏ về chỗ cũ.
+- Chạy ngầm "tự sửa khi rảnh tay" KHÔNG còn di chuột / bấm phím / giành focus: chỉ đổi vị trí + kích thước; cửa sổ cần
+  đổi Desktop được báo để bạn bấm "Khôi phục bố cục". App sửa ngầm không được sẽ không bị thử lại mỗi 10 phút nữa
+  (thử lại khi bạn bấm Khôi phục hoặc mở lại app). Cửa sổ phụ không bao giờ bị kéo bằng chuột.
+- Cửa sổ "chuyển xong mà không full": chờ cửa sổ đứng yên sau khi đổi Desktop rồi mới đặt cỡ, đặt lại tối đa 4 lần và
+  kiểm tra theo kích thước thật của hệ thống. Chỉ ghi "app giới hạn kích thước" khi app thật sự giữ một cỡ cố định;
+  còn lại báo lỗi rõ "chưa đúng kích thước" thay vì báo thành công.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/download/water-window-restore-v0.1.5/water-window-restore-0.1.5.zip
+
 ## 0.1.4 (build 5) — 2026-12-02
 
 - Sửa lỗi lúc được lúc không "Không chuyển được sang Desktop đích" (Claude, ChatGPT, WhatsApp, Photos, Water Tool
