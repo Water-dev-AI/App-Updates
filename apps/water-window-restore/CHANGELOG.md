@@ -1,5 +1,16 @@
 # CHANGELOG — WATER WINDOW RESTORE
 
+## 0.1.6 (build 7) — 2026-12-14
+
+- Sửa lỗi "Không tìm được chỗ an toàn trên thanh tiêu đề" ở Claude, ChatGPT: sau khi đưa sang màn hình đích, cửa sổ
+  có thể nằm dưới cửa sổ app khác nên mọi điểm nắm đều rơi vào app khác. Nay luôn đưa cửa sổ lên trên cùng trước khi
+  nắm, dò nhiều điểm hơn (chỉ dò, không bấm — vẫn bấm tối đa 3 lần), chưa thấy thì đưa lên lại và dò thêm lần nữa.
+  Thông báo lỗi ghi lý do các điểm bị loại (vd. "bị Final Cut Pro che: 20", "Button: 4") để dễ sửa tiếp.
+- Sửa báo nhầm "Bạn vừa dùng chuột" (vd. Spark Desktop): chỉ coi là bạn đang dùng chuột khi con trỏ đang di chuyển
+  ngay trước lúc kéo (đo 2 lần cách 0,3 s), không còn so với chỗ con trỏ lúc bấm "Khôi phục".
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/download/water-window-restore-v0.1.6/water-window-restore-0.1.6.zip
+
 ## 0.1.5 (build 6) — 2026-12-08
 
 - Chuột không còn "chạy qua chạy về, bấm lung tung": tối đa 3 điểm nắm (trước 8 điểm × 2 lượt), chỉ bấm vào chỗ trống

@@ -5,6 +5,28 @@
   <channel>
     <title>WATER WINDOW RESTORE</title>
     <item>
+      <title>Version 0.1.6</title>
+      <pubDate>Mon, 14 Dec 2026 14:13:32 +0700</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Sửa lỗi "Không tìm được chỗ an toàn trên thanh tiêu đề" ở Claude, ChatGPT: sau khi đưa sang màn hình đích, cửa sổ</li>
+</ul>
+<p>  có thể nằm dưới cửa sổ app khác nên mọi điểm nắm đều rơi vào app khác. Nay luôn đưa cửa sổ lên trên cùng trước khi</p>
+<p>  nắm, dò nhiều điểm hơn (chỉ dò, không bấm — vẫn bấm tối đa 3 lần), chưa thấy thì đưa lên lại và dò thêm lần nữa.</p>
+<p>  Thông báo lỗi ghi lý do các điểm bị loại (vd. "bị Final Cut Pro che: 20", "Button: 4") để dễ sửa tiếp.</p>
+<ul>
+<li>Sửa báo nhầm "Bạn vừa dùng chuột" (vd. Spark Desktop): chỉ coi là bạn đang dùng chuột khi con trỏ đang di chuyển</li>
+</ul>
+<p>  ngay trước lúc kéo (đo 2 lần cách 0,3 s), không còn so với chỗ con trỏ lúc bấm "Khôi phục".</p>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-window-restore-v0.1.6/water-window-restore-0.1.6.zip"
+        length="2643192"
+        type="application/octet-stream"
+        sparkle:edSignature="W4ymfLWIkK+hQ7RD8r21ZmYfEYHlyz6+MNNVaBJWlW8XKEv15geANRfUZGfTU4/wdOuH1Bq7X6i7ZW/4gweYCg=="/>
+    </item>
+    <item>
       <title>Version 0.1.5</title>
       <pubDate>Tue, 08 Dec 2026 10:52:10 +0700</pubDate>
       <sparkle:version>6</sparkle:version>
