@@ -5,6 +5,28 @@
   <channel>
     <title>WATER IMAGE GENERATOR (macOS 12+)</title>
     <item>
+      <title>Version 2.14.0</title>
+      <pubDate>Sat, 19 Dec 2026 10:15:49 +0700</pubDate>
+      <sparkle:version>50</sparkle:version>
+      <sparkle:shortVersionString>2.14.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><strong>Hai bộ prompt dùng song song</strong>, chọn ở mục <strong>3. Prompt gửi AI</strong> (luôn hiện, khoá khi đang chạy lô):</li>
+</ul>
+<p>  - <strong>1: Prompt né AI marker</strong> — <strong>mặc định mới</strong>: ảnh infographic / đồ họa phẳng kiểu bản tin truyền hình, tuyệt đối không giống ảnh chụp; người chỉ là pictogram/silhouette, không chân dung người thật; không dựng cảnh bắt giữ, xét xử, tai nạn, bạo lực như thật; tối đa 8 từ nhãn khi có số liệu, không có số liệu thì 0 số và tối đa 3 từ nhãn. Có prompt sửa ảnh đi kèm cùng phong cách đồ họa.</p>
+<p>  - <strong>2: Prompt thường</strong> — prompt cũ (ảnh thật / ảnh ghép báo chí photorealistic), giữ nguyên file <code>master-prompt.md</code> / <code>correction-prompt.md</code>, kể cả phần bạn đã tự sửa.</p>
+<ul>
+<li>Mỗi bộ có file riêng trong Workspace (bộ 1: <code>master-prompt-ne-ai-marker.md</code>, <code>correction-prompt-ne-ai-marker.md</code>). Sửa và <strong>Lưu prompt</strong> chỉ ghi vào bộ đang chọn; nút <strong>Mặc định</strong> nạp mặc định của bộ đang chọn. Đổi bộ thì prompt đang soạn được lưu vào bộ cũ trước, không mất chỉnh sửa.</li>
+<li>Máy đã cài bản cũ được chuyển sang bộ 1 một lần (nhật ký có ghi); muốn quay lại thì chọn <strong>2: Prompt thường</strong>.</li>
+<li>QC chữ trên ảnh theo bộ đang dùng: bộ 1 cho tối đa 8 từ nhãn (có số liệu) / 3 từ nhãn và không số (không có số liệu); bộ 2 giữ như cũ (6 từ / không chữ). Nhật ký đầu lô ghi bộ prompt đang dùng.</li>
+</ul>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-image-generator-v2.14.0/water-image-generator-macos12-2.14.0.zip"
+        length="4321879"
+        type="application/octet-stream"
+        sparkle:edSignature="8gt1LwKlNamGMNgfhjWkQcB/O6FbDngglE6+Jo+/B/a9txwJByKq2qkQPrdzmD1EON5vSnQDiDBdEgNpwyIuAQ=="/>
+    </item>
+    <item>
       <title>Version 2.13.0</title>
       <pubDate>Sun, 29 Nov 2026 18:21:06 +0700</pubDate>
       <sparkle:version>49</sparkle:version>

@@ -1,5 +1,16 @@
 # CHANGELOG — WATER IMAGE GENERATOR
 
+## 2.14.0 (build 50) — 2026-12-19
+
+- **Hai bộ prompt dùng song song**, chọn ở mục **3. Prompt gửi AI** (luôn hiện, khoá khi đang chạy lô):
+  - **1: Prompt né AI marker** — **mặc định mới**: ảnh infographic / đồ họa phẳng kiểu bản tin truyền hình, tuyệt đối không giống ảnh chụp; người chỉ là pictogram/silhouette, không chân dung người thật; không dựng cảnh bắt giữ, xét xử, tai nạn, bạo lực như thật; tối đa 8 từ nhãn khi có số liệu, không có số liệu thì 0 số và tối đa 3 từ nhãn. Có prompt sửa ảnh đi kèm cùng phong cách đồ họa.
+  - **2: Prompt thường** — prompt cũ (ảnh thật / ảnh ghép báo chí photorealistic), giữ nguyên file `master-prompt.md` / `correction-prompt.md`, kể cả phần bạn đã tự sửa.
+- Mỗi bộ có file riêng trong Workspace (bộ 1: `master-prompt-ne-ai-marker.md`, `correction-prompt-ne-ai-marker.md`). Sửa và **Lưu prompt** chỉ ghi vào bộ đang chọn; nút **Mặc định** nạp mặc định của bộ đang chọn. Đổi bộ thì prompt đang soạn được lưu vào bộ cũ trước, không mất chỉnh sửa.
+- Máy đã cài bản cũ được chuyển sang bộ 1 một lần (nhật ký có ghi); muốn quay lại thì chọn **2: Prompt thường**.
+- QC chữ trên ảnh theo bộ đang dùng: bộ 1 cho tối đa 8 từ nhãn (có số liệu) / 3 từ nhãn và không số (không có số liệu); bộ 2 giữ như cũ (6 từ / không chữ). Nhật ký đầu lô ghi bộ prompt đang dùng.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/tag/water-image-generator-v2.14.0
+
 ## 2.13.0 (build 49) — 2026-11-29
 
 - **Prompt mặc định thêm luật bắt buộc che mờ nội dung nhạy cảm:** nội tạng, máu, vết thương, thi thể, cảnh tai nạn hoặc bạo lực phải làm mờ mạnh đúng vùng đó (chỉ còn gợi hình, không thấy chi tiết); mặt nạn nhân (người bị hại, bị thương, tử vong, trẻ em trong vụ việc) phải che mờ, không nhận dạng được. Prompt sửa ảnh cũng giữ/che mờ các vùng này. Luật cờ Trung Quốc được viết gọn lại (nội dung không đổi).
