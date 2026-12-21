@@ -5,6 +5,22 @@
   <channel>
     <title>WATER IMAGE GENERATOR</title>
     <item>
+      <title>Version 2.14.2</title>
+      <pubDate>Mon, 21 Dec 2026 19:17:05 +0700</pubDate>
+      <sparkle:version>52</sparkle:version>
+      <sparkle:shortVersionString>2.14.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><strong>ChatGPT báo giới hạn tạo ảnh → app tự chờ rồi gửi lại.</strong> Lô 21/12: 5 shot (24–28) gửi cùng lúc rồi treo ~7 phút không có ảnh, phải dừng lô chạy lại. Nay khi ChatGPT trả lời kiểu "You've hit the image generation limit / try again in N minutes / bạn tạo ảnh quá nhanh…", app ghi <strong>BÁO GIỚI HẠN</strong> vào nhật ký, cho <strong>mọi cửa sổ WebKit</strong> cùng nghỉ (theo số phút ChatGPT báo; không ghi thì 3 phút, tối đa 30 phút) rồi gửi lại, tối đa 3 lần mỗi shot, không tính vào số lần thử lại.</li>
+<li>Chờ ảnh quá 90 giây mà ChatGPT không xử lý: nhật ký ghi kèm câu ChatGPT trả lời (nếu có) để biết lý do.</li>
+</ul>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-image-generator-v2.14.2/water-image-generator-2.14.2.zip"
+        length="4331558"
+        type="application/octet-stream"
+        sparkle:edSignature="n+19bhV4MDlDL3P9LMVGHq1ZvCMk0yiJVOk3jOD2cwi2MyKM6B4G/VMIp93ge4fs0B8AFFgUjqYP0SgaPYi9Dw=="/>
+    </item>
+    <item>
       <title>Version 2.14.1</title>
       <pubDate>Mon, 21 Dec 2026 12:47:23 +0700</pubDate>
       <sparkle:version>51</sparkle:version>

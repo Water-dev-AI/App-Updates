@@ -1,5 +1,12 @@
 # CHANGELOG — WATER IMAGE GENERATOR
 
+## 2.14.2 (build 52) — 2026-12-21
+
+- **ChatGPT báo giới hạn tạo ảnh → app tự chờ rồi gửi lại.** Lô 21/12: 5 shot (24–28) gửi cùng lúc rồi treo ~7 phút không có ảnh, phải dừng lô chạy lại. Nay khi ChatGPT trả lời kiểu "You've hit the image generation limit / try again in N minutes / bạn tạo ảnh quá nhanh…", app ghi **BÁO GIỚI HẠN** vào nhật ký, cho **mọi cửa sổ WebKit** cùng nghỉ (theo số phút ChatGPT báo; không ghi thì 3 phút, tối đa 30 phút) rồi gửi lại, tối đa 3 lần mỗi shot, không tính vào số lần thử lại.
+- Chờ ảnh quá 90 giây mà ChatGPT không xử lý: nhật ký ghi kèm câu ChatGPT trả lời (nếu có) để biết lý do.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/tag/water-image-generator-v2.14.2
+
 ## 2.14.1 (build 51) — 2026-12-21
 
 - **Sửa chọn mức phản hồi theo giao diện ChatGPT mới (12/2026).** ChatGPT gộp chọn model và mức suy nghĩ vào một nút trong ô nhập ("6.3 Astra Light", "6 Luna Medium"); mức nhanh nhất nay tên **Light** thay cho Instant. App cũ không tìm thấy "Instant" nên để nguyên mức ChatGPT đang chọn (thường là Medium) → tạo ảnh chậm và tốn hạn mức 5 giờ. Nay mục **Phản hồi = Instant / Light** chọn đúng mức Light, kiểm lại nhãn sau khi chọn, và nhật ký ghi nhãn ChatGPT đang dùng (vd "W1 sẵn sàng · Instant / Light (ChatGPT: 6.3 Astra Light)"); chưa đặt được thì ghi **CẢNH BÁO** kèm mức hiện tại.
