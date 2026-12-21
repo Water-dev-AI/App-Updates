@@ -1,5 +1,13 @@
 # CHANGELOG — WATER IMAGE GENERATOR
 
+## 2.14.1 (build 51) — 2026-12-21
+
+- **Sửa chọn mức phản hồi theo giao diện ChatGPT mới (12/2026).** ChatGPT gộp chọn model và mức suy nghĩ vào một nút trong ô nhập ("6.3 Astra Light", "6 Luna Medium"); mức nhanh nhất nay tên **Light** thay cho Instant. App cũ không tìm thấy "Instant" nên để nguyên mức ChatGPT đang chọn (thường là Medium) → tạo ảnh chậm và tốn hạn mức 5 giờ. Nay mục **Phản hồi = Instant / Light** chọn đúng mức Light, kiểm lại nhãn sau khi chọn, và nhật ký ghi nhãn ChatGPT đang dùng (vd "W1 sẵn sàng · Instant / Light (ChatGPT: 6.3 Astra Light)"); chưa đặt được thì ghi **CẢNH BÁO** kèm mức hiện tại.
+- App không đổi phiên bản model (Latest / GPT-6.2 …), chỉ đổi mức suy nghĩ.
+- Nếu ChatGPT đang ở chế độ **Work**, app chuyển về **Chat** trước khi gửi (Work là chế độ tác vụ, tốn hạn mức).
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/tag/water-image-generator-v2.14.1
+
 ## 2.14.0 (build 50) — 2026-12-19
 
 - **Hai bộ prompt dùng song song**, chọn ở mục **3. Prompt gửi AI** (luôn hiện, khoá khi đang chạy lô):

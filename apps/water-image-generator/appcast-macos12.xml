@@ -5,6 +5,23 @@
   <channel>
     <title>WATER IMAGE GENERATOR (macOS 12+)</title>
     <item>
+      <title>Version 2.14.1</title>
+      <pubDate>Mon, 21 Dec 2026 12:47:23 +0700</pubDate>
+      <sparkle:version>51</sparkle:version>
+      <sparkle:shortVersionString>2.14.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><strong>Sửa chọn mức phản hồi theo giao diện ChatGPT mới (12/2026).</strong> ChatGPT gộp chọn model và mức suy nghĩ vào một nút trong ô nhập ("6.3 Astra Light", "6 Luna Medium"); mức nhanh nhất nay tên <strong>Light</strong> thay cho Instant. App cũ không tìm thấy "Instant" nên để nguyên mức ChatGPT đang chọn (thường là Medium) → tạo ảnh chậm và tốn hạn mức 5 giờ. Nay mục <strong>Phản hồi = Instant / Light</strong> chọn đúng mức Light, kiểm lại nhãn sau khi chọn, và nhật ký ghi nhãn ChatGPT đang dùng (vd "W1 sẵn sàng · Instant / Light (ChatGPT: 6.3 Astra Light)"); chưa đặt được thì ghi <strong>CẢNH BÁO</strong> kèm mức hiện tại.</li>
+<li>App không đổi phiên bản model (Latest / GPT-6.2 …), chỉ đổi mức suy nghĩ.</li>
+<li>Nếu ChatGPT đang ở chế độ <strong>Work</strong>, app chuyển về <strong>Chat</strong> trước khi gửi (Work là chế độ tác vụ, tốn hạn mức).</li>
+</ul>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-image-generator-v2.14.1/water-image-generator-macos12-2.14.1.zip"
+        length="4331490"
+        type="application/octet-stream"
+        sparkle:edSignature="jG/kEazeoYIj71pX6ZQTmRPouCxjGQE0Nx7LtK0lkfVZeIDuwdhkfOPF4YH257SaRwFZk0z56nIYZzVLSPxhCA=="/>
+    </item>
+    <item>
       <title>Version 2.14.0</title>
       <pubDate>Sat, 19 Dec 2026 10:15:49 +0700</pubDate>
       <sparkle:version>50</sparkle:version>
