@@ -1,5 +1,13 @@
 # CHANGELOG — WorldMove Sync
 
+## [1.24.1] - 2026-12-22
+
+### Fixed
+
+- **CHECK XUẤT THIẾU không còn báo nhầm đơn eSIM lỗi.** Đơn mà FastMove ghi "Unreceived / Failure" (eSIM failure, không giao hàng) được bỏ khỏi My Bill trước khi đối chiếu. File Excel My Bill không có cột trạng thái, nên app đọc trạng thái từ bảng My Bill trên trang (đúng khoảng ngày đã chọn). Nhật ký ghi rõ số mã Failure đã bỏ và danh sách mã. Nếu không đọc được bảng, app giữ cách đối chiếu cũ.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/download/worldmove-sync-v1.24.1/worldmove-sync-1.24.1.zip
+
 ## [1.24.0] - 2026-12-01
 
 ### Added

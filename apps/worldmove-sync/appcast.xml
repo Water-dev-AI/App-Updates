@@ -5,6 +5,22 @@
   <channel>
     <title>WorldMove Sync</title>
     <item>
+      <title>Version 1.24.1</title>
+      <pubDate>Tue, 22 Dec 2026 15:29:22 +0700</pubDate>
+      <sparkle:version>122</sparkle:version>
+      <sparkle:shortVersionString>1.24.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h4>Fixed</h4>
+<ul>
+<li><strong>CHECK XUẤT THIẾU không còn báo nhầm đơn eSIM lỗi.</strong> Đơn mà FastMove ghi "Unreceived / Failure" (eSIM failure, không giao hàng) được bỏ khỏi My Bill trước khi đối chiếu. File Excel My Bill không có cột trạng thái, nên app đọc trạng thái từ bảng My Bill trên trang (đúng khoảng ngày đã chọn). Nhật ký ghi rõ số mã Failure đã bỏ và danh sách mã. Nếu không đọc được bảng, app giữ cách đối chiếu cũ.</li>
+</ul>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/worldmove-sync-v1.24.1/worldmove-sync-1.24.1.zip"
+        length="2914579"
+        type="application/octet-stream"
+        sparkle:edSignature="o5iwLjjnubxPybQ7dKzIE4hkTcx8njuudHmAMn8tNtaOQMDwu9jcoue72Nn0wX1ntM5K+vDBZFnXcf8i3Ar3AA=="/>
+    </item>
+    <item>
       <title>Version 1.24.0</title>
       <pubDate>Tue, 01 Dec 2026 09:46:54 +0700</pubDate>
       <sparkle:version>121</sparkle:version>
