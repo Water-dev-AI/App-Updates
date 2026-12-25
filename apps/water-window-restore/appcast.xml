@@ -5,6 +5,27 @@
   <channel>
     <title>WATER WINDOW RESTORE</title>
     <item>
+      <title>Version 0.1.7</title>
+      <pubDate>Fri, 25 Dec 2026 12:49:01 +0700</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Thêm cách đổi Desktop KHÔNG dùng chuột/phím (mẹo "compat workspace" như yabai trên macOS 15+), thử trước khi kéo</li>
+</ul>
+<p>  chuột. Chạy được thì chuột không động đậy; macOS chặn thì quay về cách kéo như cũ. Kết quả ghi rõ "(đổi Desktop</p>
+<p>  không dùng chuột)" hoặc "(đổi Desktop bằng kéo chuột)". Chạy ngầm và cửa sổ phụ cũng dùng được cách này.</p>
+<ul>
+<li>Thanh tiêu đề bị cửa sổ nổi của app khác che (vd. Helium luôn nằm trên cùng): dời tạm cửa sổ xuống cho thanh tiêu</li>
+</ul>
+<p>  đề lộ ra rồi mới nắm; xong đặt lại đúng kích thước. Không đụng tới app đang che.</p>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-window-restore-v0.1.7/water-window-restore-0.1.7.zip"
+        length="2645023"
+        type="application/octet-stream"
+        sparkle:edSignature="hC7CV4LSPfvHJZu7g6z6SwSXgYthvplZ5Uv2oE8IlOBc3SFhhubjAQe3zAXJyRTNYgNa+A+Z0iFWFjJH+ezSDw=="/>
+    </item>
+    <item>
       <title>Version 0.1.6</title>
       <pubDate>Mon, 14 Dec 2026 14:13:32 +0700</pubDate>
       <sparkle:version>7</sparkle:version>

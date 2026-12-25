@@ -1,5 +1,15 @@
 # CHANGELOG — WATER WINDOW RESTORE
 
+## 0.1.7 (build 8) — 2026-12-25
+
+- Thêm cách đổi Desktop KHÔNG dùng chuột/phím (mẹo "compat workspace" như yabai trên macOS 15+), thử trước khi kéo
+  chuột. Chạy được thì chuột không động đậy; macOS chặn thì quay về cách kéo như cũ. Kết quả ghi rõ "(đổi Desktop
+  không dùng chuột)" hoặc "(đổi Desktop bằng kéo chuột)". Chạy ngầm và cửa sổ phụ cũng dùng được cách này.
+- Thanh tiêu đề bị cửa sổ nổi của app khác che (vd. Helium luôn nằm trên cùng): dời tạm cửa sổ xuống cho thanh tiêu
+  đề lộ ra rồi mới nắm; xong đặt lại đúng kích thước. Không đụng tới app đang che.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/download/water-window-restore-v0.1.7/water-window-restore-0.1.7.zip
+
 ## 0.1.6 (build 7) — 2026-12-14
 
 - Sửa lỗi "Không tìm được chỗ an toàn trên thanh tiêu đề" ở Claude, ChatGPT: sau khi đưa sang màn hình đích, cửa sổ
