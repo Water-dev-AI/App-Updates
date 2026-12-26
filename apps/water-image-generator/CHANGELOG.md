@@ -1,5 +1,13 @@
 # CHANGELOG — WATER IMAGE GENERATOR
 
+## 2.15.1 (build 54) — 2026-12-26
+
+- **Giảm hao hạn mức ChatGPT.** Từ 12/2026 gói Plus tính mỗi ảnh vào hạn mức chung (5 giờ + tuần); lô thử với prompt mới chỉ được 29 ảnh.
+  - **Mỗi shot một chat mới:** trước đây mỗi WebKit dồn cả lô vào một chat, chat càng dài mỗi lần gửi ChatGPT càng phải đọc lại nhiều prompt + ảnh cũ. Nay mỗi shot mở chat mới; các lượt sửa QC của shot đó vẫn trong chat của nó. Nhật ký ghi "mở chat mới cho shot". Cuối lô app vẫn tự xoá các chat tạm.
+  - **Prompt thường:** kiểm tra lãnh đạo đương nhiệm bằng hiểu biết sẵn có, **không tìm kiếm web, không suy nghĩ dài**; không chắc thì bỏ chân dung. Máy đang dùng prompt mặc định được tự cập nhật; máy đã tự sửa thì app hỏi.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/tag/water-image-generator-v2.15.1
+
 ## 2.15.0 (build 53) — 2026-12-26
 
 - **Prompt "2: Prompt thường" mặc định thay bằng mẫu mới bạn gửi.** Mẫu mới thêm:

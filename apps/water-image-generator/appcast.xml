@@ -5,6 +5,23 @@
   <channel>
     <title>WATER IMAGE GENERATOR</title>
     <item>
+      <title>Version 2.15.1</title>
+      <pubDate>Sat, 26 Dec 2026 12:17:21 +0700</pubDate>
+      <sparkle:version>54</sparkle:version>
+      <sparkle:shortVersionString>2.15.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><strong>Giảm hao hạn mức ChatGPT.</strong> Từ 12/2026 gói Plus tính mỗi ảnh vào hạn mức chung (5 giờ + tuần); lô thử với prompt mới chỉ được 29 ảnh.</li>
+</ul>
+<p>  - <strong>Mỗi shot một chat mới:</strong> trước đây mỗi WebKit dồn cả lô vào một chat, chat càng dài mỗi lần gửi ChatGPT càng phải đọc lại nhiều prompt + ảnh cũ. Nay mỗi shot mở chat mới; các lượt sửa QC của shot đó vẫn trong chat của nó. Nhật ký ghi "mở chat mới cho shot". Cuối lô app vẫn tự xoá các chat tạm.</p>
+<p>  - <strong>Prompt thường:</strong> kiểm tra lãnh đạo đương nhiệm bằng hiểu biết sẵn có, <strong>không tìm kiếm web, không suy nghĩ dài</strong>; không chắc thì bỏ chân dung. Máy đang dùng prompt mặc định được tự cập nhật; máy đã tự sửa thì app hỏi.</p>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-image-generator-v2.15.1/water-image-generator-2.15.1.zip"
+        length="4341689"
+        type="application/octet-stream"
+        sparkle:edSignature="wNq3v53x+uVpPU64KtyxooGbKeS4HE9sRGtQPODc3u9yU073CtgDBCu6qMwDrfGiZlwRhakwK2rA7U3L0+I/BQ=="/>
+    </item>
+    <item>
       <title>Version 2.15.0</title>
       <pubDate>Sat, 26 Dec 2026 11:44:56 +0700</pubDate>
       <sparkle:version>53</sparkle:version>
