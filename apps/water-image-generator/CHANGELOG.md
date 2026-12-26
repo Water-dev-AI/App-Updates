@@ -1,5 +1,19 @@
 # CHANGELOG — WATER IMAGE GENERATOR
 
+## 2.15.0 (build 53) — 2026-12-26
+
+- **Prompt "2: Prompt thường" mặc định thay bằng mẫu mới bạn gửi.** Mẫu mới thêm:
+  - Chân dung lãnh đạo / người giữ chức vụ phải xác minh đúng người **đương nhiệm** (đúng thời điểm của đoạn tin), không dùng người tiền nhiệm; không chắc thì bỏ chân dung.
+  - Số viết bằng **chữ số** (`45.000`, không "45 nghìn"); chỉ giữ "triệu"/"tỷ" khi số quá dài.
+  - Tiền tệ ghi đúng **mã** (`USD`, `VND`, `EUR`), không ghi chung chung "đô la".
+  - Mỗi từ trong nhãn **viết hoa chữ cái đầu**.
+  - Vẫn giữ luật ảnh thật, cờ Trung Quốc úa màu, che mờ nội dung nhạy cảm.
+- Máy đang dùng prompt thường mặc định (chưa tự sửa) được **tự cập nhật**; máy đã tự sửa prompt thì app hỏi "Giữ prompt của tôi" / "Dùng prompt mặc định mới" (có sao lưu). Bộ "1: Prompt né AI marker" không đổi.
+- **QC hiểu số đã đổi cách viết:** ảnh ghi `45.000` cho đoạn tin "45 nghìn", `1.500.000` cho "1,5 triệu", `14.000.000.000 USD` cho "14 tỷ USD" không còn bị coi là "số lạ".
+- Mẫu mới dài hơn (6 352 ký tự), nên giới hạn prompt gửi đi nâng từ 7 000 lên 7 500 ký tự. App vẫn tự bớt ngữ cảnh các shot liền kề để không vượt giới hạn, nên thường chỉ còn 0–1 shot trước/sau.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/tag/water-image-generator-v2.15.0
+
 ## 2.14.2 (build 52) — 2026-12-21
 
 - **ChatGPT báo giới hạn tạo ảnh → app tự chờ rồi gửi lại.** Lô 21/12: 5 shot (24–28) gửi cùng lúc rồi treo ~7 phút không có ảnh, phải dừng lô chạy lại. Nay khi ChatGPT trả lời kiểu "You've hit the image generation limit / try again in N minutes / bạn tạo ảnh quá nhanh…", app ghi **BÁO GIỚI HẠN** vào nhật ký, cho **mọi cửa sổ WebKit** cùng nghỉ (theo số phút ChatGPT báo; không ghi thì 3 phút, tối đa 30 phút) rồi gửi lại, tối đa 3 lần mỗi shot, không tính vào số lần thử lại.
