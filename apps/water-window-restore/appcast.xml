@@ -5,6 +5,23 @@
   <channel>
     <title>WATER WINDOW RESTORE</title>
     <item>
+      <title>Version 0.1.8</title>
+      <pubDate>Sat, 26 Dec 2026 11:36:07 +0700</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Sửa lỗi Claude (và app tương tự) không được chuyển Desktop: app có cửa sổ ẩn "gán cho mọi Desktop" to hơn cửa sổ</li>
+</ul>
+<p>  thật, nên cửa sổ thật bị xếp thành "cửa sổ 3" và bị coi là cửa sổ phụ (để nguyên). Nay bỏ qua các cửa sổ gán cho</p>
+<p>  mọi Desktop khi chọn cửa sổ chính; chạy ngầm cũng nhận ra đúng cửa sổ đang lệch.</p>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-window-restore-v0.1.8/water-window-restore-0.1.8.zip"
+        length="2645091"
+        type="application/octet-stream"
+        sparkle:edSignature="/PJexai6JpbQYJMEPw9WpGwmqRQ/C5jgBaUi8QfBRqkRfssOZq8ebUw1aR2qLCPhGtFY/L/azqYl6SO7nzL2DQ=="/>
+    </item>
+    <item>
       <title>Version 0.1.7</title>
       <pubDate>Fri, 25 Dec 2026 12:49:01 +0700</pubDate>
       <sparkle:version>8</sparkle:version>

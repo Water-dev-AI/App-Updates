@@ -1,5 +1,13 @@
 # CHANGELOG — WATER WINDOW RESTORE
 
+## 0.1.8 (build 9) — 2026-12-26
+
+- Sửa lỗi Claude (và app tương tự) không được chuyển Desktop: app có cửa sổ ẩn "gán cho mọi Desktop" to hơn cửa sổ
+  thật, nên cửa sổ thật bị xếp thành "cửa sổ 3" và bị coi là cửa sổ phụ (để nguyên). Nay bỏ qua các cửa sổ gán cho
+  mọi Desktop khi chọn cửa sổ chính; chạy ngầm cũng nhận ra đúng cửa sổ đang lệch.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/download/water-window-restore-v0.1.8/water-window-restore-0.1.8.zip
+
 ## 0.1.7 (build 8) — 2026-12-25
 
 - Thêm cách đổi Desktop KHÔNG dùng chuột/phím (mẹo "compat workspace" như yabai trên macOS 15+), thử trước khi kéo
