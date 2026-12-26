@@ -5,6 +5,23 @@
   <channel>
     <title>WATER IMAGE GENERATOR (macOS 12+)</title>
     <item>
+      <title>Version 2.15.2</title>
+      <pubDate>Sat, 26 Dec 2026 12:51:24 +0700</pubDate>
+      <sparkle:version>55</sparkle:version>
+      <sparkle:shortVersionString>2.15.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><strong>Quay lại như 2.15.0</strong> (hết lượt hôm 26/12 là do dùng Codex tạo ảnh song song, không phải do prompt):</li>
+</ul>
+<p>  - Prompt "2: Prompt thường" mặc định trở lại đúng mẫu 2.15.0 (xác minh lãnh đạo đương nhiệm bằng nguồn cập nhật, đáng tin cậy; 6 352 ký tự), không sửa thêm. Máy đang dùng prompt mặc định được tự cập nhật; máy đã tự sửa thì app hỏi.</p>
+<p>  - Bỏ "mỗi shot một chat mới": mỗi WebKit lại dùng một chat cho cả lô như trước (5 WebKit → 5 chat).</p>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-image-generator-v2.15.2/water-image-generator-macos12-2.15.2.zip"
+        length="4370970"
+        type="application/octet-stream"
+        sparkle:edSignature="DXbMJrafLq8yLbam0jHjQ1NQObcBHoz1QNi6ZzfohUuVHM2OaJkjXnd3S3Flke6X9FwodfujXNapFjM/ofe4Cw=="/>
+    </item>
+    <item>
       <title>Version 2.15.1</title>
       <pubDate>Sat, 26 Dec 2026 12:17:21 +0700</pubDate>
       <sparkle:version>54</sparkle:version>
