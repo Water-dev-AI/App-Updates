@@ -1,5 +1,14 @@
 # CHANGELOG — Water Tool Autopublisher
 
+## 2.11.1 — Build 48 — 2026-12-26
+
+- **Hết lượt Codex/ChatGPT thì chờ đúng giờ mở lại rồi tự chạy tiếp**, không còn thử lại nhiều lần rồi lỗi. App đọc giờ mở lại trực tiếp từ Codex; hạn mức tuần thì hiện cả ngày.
+- **Kiểm tra hạn mức trước khi tạo bài/ảnh** (không tốn lượt), nên biết ngay thay vì chờ vài phút mới báo lỗi. Tắt mở lại app vẫn nhớ giờ chờ.
+- **Bài đã viết xong mà thiếu ảnh** được làm nốt ảnh khi có lượt lại, không viết lại nội dung.
+- Báo lỗi tạo ảnh kèm câu trả lời thật của Codex.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/download/water-tool-autopublisher-v2.11.1/water-tool-autopublisher-2.11.1.zip
+
 ## 2.11.0 — Build 47 — 2026-12-26
 
 - **6 mẫu bài luân phiên** thay cho một kiểu: Kể chuyện, Mẹo du lịch, Quảng cáo SIM, Đố vui, Hỏi đáp eSIM, So sánh lựa chọn. Mỗi mẫu có lời văn, ảnh, lời mời và hashtag riêng; bật/tắt trong Cài đặt, sửa lời trong Prompts.
