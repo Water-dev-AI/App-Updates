@@ -5,6 +5,28 @@
   <channel>
     <title>Water Tool Autopublisher</title>
     <item>
+      <title>Version 2.11.0</title>
+      <pubDate>Sat, 26 Dec 2026 12:12:06 +0700</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>2.11.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><strong>6 mẫu bài luân phiên</strong> thay cho một kiểu: Kể chuyện, Mẹo du lịch, Quảng cáo SIM, Đố vui, Hỏi đáp eSIM, So sánh lựa chọn. Mỗi mẫu có lời văn, ảnh, lời mời và hashtag riêng; bật/tắt trong Cài đặt, sửa lời trong Prompts.</li>
+<li><strong>10 bài/ngày trong khung 8:00–22:00</strong> thay cho mỗi giờ một bài. Đổi số bài và khung giờ trong Cài đặt. Ngày đã có đủ lịch cũ sẽ không bị thêm bài.</li>
+<li><strong>Giá và link sản phẩm thật</strong> từ muaesim.com cho mẫu Quảng cáo và So sánh; AI không tự viết giá.</li>
+<li><strong>Trang Thống kê</strong>: lượt xem, tiếp cận, cảm xúc, bình luận, chia sẻ, so sánh hiệu quả từng mẫu.</li>
+<li><strong>Báo bình luận mới</strong> bằng thông báo trên Mac và mail, kèm nội dung bình luận và link mở bài. Cần nhập Gmail gửi, Mật khẩu ứng dụng và mail nhận trong Cài đặt.</li>
+<li><strong>Nhãn nội dung AI</strong> của Meta cho bài dùng ảnh AI (tắt được trong Cài đặt).</li>
+<li><strong>Tự cài bản mới</strong> bật sẵn, tắt được trong Cài đặt.</li>
+<li>Sau khi cập nhật, hãy chạy <strong>Kiểm tra tự động · không đăng</strong> một lần.</li>
+</ul>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-tool-autopublisher-v2.11.0/water-tool-autopublisher-2.11.0.zip"
+        length="7975507"
+        type="application/octet-stream"
+        sparkle:edSignature="gVfQwrCEwiNRtWxXC8CwOOTM/AkREbp04Z8mwmDJ9ELI2Vcy6VxM91hyRXCraJp4MZtFyj31JhdYyMM4QKX5Ag=="/>
+    </item>
+    <item>
       <title>Version 2.10.1</title>
       <pubDate>Sun, 15 Nov 2026 16:16:57 +0700</pubDate>
       <sparkle:version>46</sparkle:version>

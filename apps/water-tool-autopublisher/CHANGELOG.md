@@ -1,5 +1,18 @@
 # CHANGELOG — Water Tool Autopublisher
 
+## 2.11.0 — Build 47 — 2026-12-26
+
+- **6 mẫu bài luân phiên** thay cho một kiểu: Kể chuyện, Mẹo du lịch, Quảng cáo SIM, Đố vui, Hỏi đáp eSIM, So sánh lựa chọn. Mỗi mẫu có lời văn, ảnh, lời mời và hashtag riêng; bật/tắt trong Cài đặt, sửa lời trong Prompts.
+- **10 bài/ngày trong khung 8:00–22:00** thay cho mỗi giờ một bài. Đổi số bài và khung giờ trong Cài đặt. Ngày đã có đủ lịch cũ sẽ không bị thêm bài.
+- **Giá và link sản phẩm thật** từ muaesim.com cho mẫu Quảng cáo và So sánh; AI không tự viết giá.
+- **Trang Thống kê**: lượt xem, tiếp cận, cảm xúc, bình luận, chia sẻ, so sánh hiệu quả từng mẫu.
+- **Báo bình luận mới** bằng thông báo trên Mac và mail, kèm nội dung bình luận và link mở bài. Cần nhập Gmail gửi, Mật khẩu ứng dụng và mail nhận trong Cài đặt.
+- **Nhãn nội dung AI** của Meta cho bài dùng ảnh AI (tắt được trong Cài đặt).
+- **Tự cài bản mới** bật sẵn, tắt được trong Cài đặt.
+- Sau khi cập nhật, hãy chạy **Kiểm tra tự động · không đăng** một lần.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/download/water-tool-autopublisher-v2.11.0/water-tool-autopublisher-2.11.0.zip
+
 ## 2.10.1 — Build 46 — 2026-11-15
 
 - **Không còn đụng vào clipboard**: khi điền caption vào Meta, app không ghi caption vào clipboard của macOS nữa, nên bạn không bị dán nhầm caption và trình quản lý clipboard không lưu caption.
