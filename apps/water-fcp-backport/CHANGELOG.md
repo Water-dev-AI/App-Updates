@@ -1,5 +1,14 @@
 # CHANGELOG — WATER FCP BACKPORT
 
+## 0.1.8 (build 9) — 2026-12-31
+
+- Sửa lỗi gửi nhầm file cũ: thả file .zip (hoặc file không đọc được) rồi bấm Gửi thì app gửi file XML mở trước đó.
+  Nay chỉ nhận .fcpxml / .fcpxmld; loại khác báo lỗi đỏ ngay tại ô thả và file cũ bị bỏ, nút Gửi tắt.
+- Gửi thành công → file được xoá khỏi ô, hiện "Đã gửi … lúc …". Gửi lỗi → giữ file lại để gửi lại.
+- Thả nhiều file cùng lúc → báo thả từng file một.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/download/water-fcp-backport-v0.1.8/water-fcp-backport-0.1.8.zip
+
 ## 0.1.7 (build 8) — 2026-12-02
 
 - Ô thả file to ở mục 1: kéo file XML thả vào (hoặc bấm để chọn file).

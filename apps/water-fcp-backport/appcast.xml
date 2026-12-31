@@ -5,6 +5,26 @@
   <channel>
     <title>WATER FCP BACKPORT</title>
     <item>
+      <title>Version 0.1.8</title>
+      <pubDate>Thu, 31 Dec 2026 17:57:14 +0700</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Sửa lỗi gửi nhầm file cũ: thả file .zip (hoặc file không đọc được) rồi bấm Gửi thì app gửi file XML mở trước đó.</li>
+</ul>
+<p>  Nay chỉ nhận .fcpxml / .fcpxmld; loại khác báo lỗi đỏ ngay tại ô thả và file cũ bị bỏ, nút Gửi tắt.</p>
+<ul>
+<li>Gửi thành công → file được xoá khỏi ô, hiện "Đã gửi … lúc …". Gửi lỗi → giữ file lại để gửi lại.</li>
+<li>Thả nhiều file cùng lúc → báo thả từng file một.</li>
+</ul>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-fcp-backport-v0.1.8/water-fcp-backport-0.1.8.zip"
+        length="3210493"
+        type="application/octet-stream"
+        sparkle:edSignature="KaCBx5cYHG7KyTQWHKLD77BwWCe8iQ2fnFiZXK8GZ4hP1Qbd2mk296KtoRtNQOXW4md/kd2WtcLoYux7YGnEDw=="/>
+    </item>
+    <item>
       <title>Version 0.1.7</title>
       <pubDate>Wed, 02 Dec 2026 19:17:07 +0700</pubDate>
       <sparkle:version>8</sparkle:version>
