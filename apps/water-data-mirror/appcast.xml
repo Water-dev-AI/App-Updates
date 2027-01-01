@@ -5,6 +5,21 @@
   <channel>
     <title>Water Data Mirror</title>
     <item>
+      <title>Version 1.8.4</title>
+      <pubDate>Fri, 01 Jan 2027 18:39:28 +0700</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>1.8.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Sửa lỗi <strong>app kẹt "Đang dừng…" / "Đang đồng bộ…" hàng giờ với ~100% CPU và không lượt nào hoàn tất</strong>: ở bước lưu lịch sử phiên bản (<code>-older</code>/<code>-deleted</code>), mỗi file được lưu lại đọc + kiểm tra + ghi lại toàn bộ chỉ mục lịch sử (hàng nghìn folder). Lượt có nhiều file thay đổi/bị xoá vì thế chạy gần như không dứt. Giờ chỉ mục được cập nhật một lần cho cả lượt — nhanh hơn hàng nghìn lần với mirror lớn. Folder lịch sử vẫn luôn được bảo vệ (chỉ mục được ghi cả khi lỗi giữa chừng); không đổi dữ liệu nào.</li>
+</ul>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-data-mirror-v1.8.4/water-data-mirror-1.8.4.zip"
+        length="4055023"
+        type="application/octet-stream"
+        sparkle:edSignature="Eq8+eF7Aqx3DwVpNk5HK+7gowgptvFvAPiTww6jQ19yQ4RR/78W1OOJ7BSi3MjFoJHhuW2fGdujJ8zvpDVMYDw=="/>
+    </item>
+    <item>
       <title>Version 1.8.3</title>
       <pubDate>Mon, 07 Dec 2026 19:00:25 +0700</pubDate>
       <sparkle:version>23</sparkle:version>

@@ -1,5 +1,11 @@
 # CHANGELOG — Water Data Mirror
 
+## 1.8.4 (24) — 2027-01-01
+
+- Sửa lỗi **app kẹt "Đang dừng…" / "Đang đồng bộ…" hàng giờ với ~100% CPU và không lượt nào hoàn tất**: ở bước lưu lịch sử phiên bản (`-older`/`-deleted`), mỗi file được lưu lại đọc + kiểm tra + ghi lại toàn bộ chỉ mục lịch sử (hàng nghìn folder). Lượt có nhiều file thay đổi/bị xoá vì thế chạy gần như không dứt. Giờ chỉ mục được cập nhật một lần cho cả lượt — nhanh hơn hàng nghìn lần với mirror lớn. Folder lịch sử vẫn luôn được bảo vệ (chỉ mục được ghi cả khi lỗi giữa chừng); không đổi dữ liệu nào.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/download/water-data-mirror-v1.8.4/water-data-mirror-1.8.4.zip
+
 ## 1.8.3 (23) — 2026-12-07
 
 - Sửa lỗi **báo "Đang dừng…" nhưng app vẫn chạy nặng CPU**: bước app tự quét toàn bộ nguồn để nhận ra file đổi tên/di chuyển (chạy khi mở app, khi bấm Đồng bộ ngay, hoặc khi chưa có chỉ mục) trước đây không nghe lệnh dừng nên phải quét hết mới dừng. Giờ bấm **Dừng lượt đồng bộ** hoặc vào **khung giờ không đồng bộ** là dừng ngay; chỉ mục cũ giữ nguyên, lượt sau quét lại.
