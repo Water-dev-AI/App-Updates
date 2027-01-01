@@ -5,6 +5,24 @@
   <channel>
     <title>Water Tool Autopublisher</title>
     <item>
+      <title>Version 2.11.2</title>
+      <pubDate>Fri, 01 Jan 2027 19:26:46 +0700</pubDate>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>2.11.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><strong>Tự đổi model Codex khi tài khoản ChatGPT không còn được dùng model đã chọn</strong> (ví dụ GPT-5.6 Terra), thay vì lỗi mãi. Danh sách model trong Cài đặt đọc trực tiếp từ Codex.</li>
+<li><strong>Thử lại không còn tạo hàng loạt bài trùng</strong>: bài đã đủ nội dung và ảnh thì chỉ gửi lại; bài lỗi khác thì chuyển sang nước và mẫu khác, thời gian chờ giãn dần đến 3 giờ.</li>
+<li><strong>Tránh đăng trùng</strong>: mọi lỗi sau khi đã bấm gửi chuyển thành “Cần kiểm tra Meta”, app không tự gửi lại.</li>
+<li>Báo lỗi Codex ngắn gọn, và trang Lịch đăng hiện nội dung lỗi ngay dưới bài thất bại.</li>
+</ul>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-tool-autopublisher-v2.11.2/water-tool-autopublisher-2.11.2.zip"
+        length="8172518"
+        type="application/octet-stream"
+        sparkle:edSignature="Ty4P9Nk2l6B7SvH0C4F7t7JQNhV8RVjImOuXR3fdnNcAGmnaYWwDme1UHXOecFNaNQKNaNG4BsSk9bBAz2CFBw=="/>
+    </item>
+    <item>
       <title>Version 2.11.1</title>
       <pubDate>Sat, 26 Dec 2026 12:53:44 +0700</pubDate>
       <sparkle:version>48</sparkle:version>

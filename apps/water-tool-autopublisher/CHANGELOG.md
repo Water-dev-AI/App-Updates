@@ -1,5 +1,14 @@
 # CHANGELOG — Water Tool Autopublisher
 
+## 2.11.2 — Build 49 — 2026-12-30
+
+- **Tự đổi model Codex khi tài khoản ChatGPT không còn được dùng model đã chọn** (ví dụ GPT-5.6 Terra), thay vì lỗi mãi. Danh sách model trong Cài đặt đọc trực tiếp từ Codex.
+- **Thử lại không còn tạo hàng loạt bài trùng**: bài đã đủ nội dung và ảnh thì chỉ gửi lại; bài lỗi khác thì chuyển sang nước và mẫu khác, thời gian chờ giãn dần đến 3 giờ.
+- **Tránh đăng trùng**: mọi lỗi sau khi đã bấm gửi chuyển thành “Cần kiểm tra Meta”, app không tự gửi lại.
+- Báo lỗi Codex ngắn gọn, và trang Lịch đăng hiện nội dung lỗi ngay dưới bài thất bại.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/download/water-tool-autopublisher-v2.11.2/water-tool-autopublisher-2.11.2.zip
+
 ## 2.11.1 — Build 48 — 2026-12-26
 
 - **Hết lượt Codex/ChatGPT thì chờ đúng giờ mở lại rồi tự chạy tiếp**, không còn thử lại nhiều lần rồi lỗi. App đọc giờ mở lại trực tiếp từ Codex; hạn mức tuần thì hiện cả ngày.
