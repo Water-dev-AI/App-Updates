@@ -1,5 +1,12 @@
 # CHANGELOG — WATER IMAGE GENERATOR
 
+## 2.16.1 (build 57) — 2027-01-02
+
+- **Sửa lỗi chọn Instant / Light mà ChatGPT vẫn chạy Medium:** app không mở được menu chọn mức của ChatGPT. Nay app mở menu như bấm chuột thật, đọc lại nhãn để chắc đã đổi, và kiểm lại trước **mỗi** shot.
+- Nếu vẫn không đổi được, nhật ký ghi rõ ChatGPT đang ở mức nào và menu có những mục gì.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/tag/water-image-generator-v2.16.1
+
 ## 2.16.0 (build 56) — 2027-01-02
 
 - **Tiết kiệm lượt tạo ảnh** (mục 2. Thiết lập → Tiết kiệm lượt), 3 mức: **Hơi tiết kiệm** (giữ tối đa 75% shot), **Tiết kiệm trung bình** (50%), **Cực tiết kiệm** (30%). Mặc định tắt.

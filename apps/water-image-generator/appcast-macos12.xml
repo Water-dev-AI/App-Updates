@@ -5,6 +5,22 @@
   <channel>
     <title>WATER IMAGE GENERATOR (macOS 12+)</title>
     <item>
+      <title>Version 2.16.1</title>
+      <pubDate>Sat, 02 Jan 2027 17:32:13 +0700</pubDate>
+      <sparkle:version>57</sparkle:version>
+      <sparkle:shortVersionString>2.16.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><strong>Sửa lỗi chọn Instant / Light mà ChatGPT vẫn chạy Medium:</strong> app không mở được menu chọn mức của ChatGPT. Nay app mở menu như bấm chuột thật, đọc lại nhãn để chắc đã đổi, và kiểm lại trước <strong>mỗi</strong> shot.</li>
+<li>Nếu vẫn không đổi được, nhật ký ghi rõ ChatGPT đang ở mức nào và menu có những mục gì.</li>
+</ul>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-image-generator-v2.16.1/water-image-generator-macos12-2.16.1.zip"
+        length="4433244"
+        type="application/octet-stream"
+        sparkle:edSignature="Yyjb6gjWkYw7IDJ6pDvsC281sa/+Qspe6oRDOD+pm65PEJmrGRmof4flQnlh2T+hcnwX7jb1Hjuejw69dPTwBw=="/>
+    </item>
+    <item>
       <title>Version 2.16.0</title>
       <pubDate>Sat, 02 Jan 2027 16:54:04 +0700</pubDate>
       <sparkle:version>56</sparkle:version>
