@@ -5,6 +5,26 @@
   <channel>
     <title>WATER IMAGE GENERATOR</title>
     <item>
+      <title>Version 2.16.0</title>
+      <pubDate>Sat, 02 Jan 2027 16:54:04 +0700</pubDate>
+      <sparkle:version>56</sparkle:version>
+      <sparkle:shortVersionString>2.16.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><strong>Tiết kiệm lượt tạo ảnh</strong> (mục 2. Thiết lập → Tiết kiệm lượt), 3 mức: <strong>Hơi tiết kiệm</strong> (giữ tối đa 75% shot), <strong>Tiết kiệm trung bình</strong> (50%), <strong>Cực tiết kiệm</strong> (30%). Mặc định tắt.</li>
+</ul>
+<p>  - Ưu tiên giữ shot có số liệu, rồi shot phức tạp / khó tìm tư liệu; loại trước các cảnh chung chung dễ tìm video (người đi đường, văn phòng, gõ máy tính, họp…).</p>
+<p>  - App tự phân tích trên máy, không tốn lượt AI. Shot bị loại chỉ bỏ tick và ghi lý do; tick lại từng shot hoặc bấm <strong>Tick lại shot đã loại</strong> nếu còn lượt.</p>
+<ul>
+<li><strong>Sửa ảnh bị lạc sang Trung Quốc:</strong> trước đây prompt nào cũng kèm luật cờ Trung Quốc và ví dụ Đài Loan, kể cả tin châu Âu, nên AI dễ vẽ luôn cờ và người Trung Quốc. Nay luật này chỉ gửi khi bản tin có liên quan Trung Quốc. Mọi prompt có thêm luật: người, kiến trúc, quốc kỳ phải đúng nước trong tin. Prompt lưu trong app không bị sửa.</li>
+</ul>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-image-generator-v2.16.0/water-image-generator-2.16.0.zip"
+        length="4396527"
+        type="application/octet-stream"
+        sparkle:edSignature="/TisxE8SbdTy+3w09PbQ8d7HUpQhFdFO87CS78wa2HyvJ/GuFRtPB8UKmsy0y0/DASNl9T/CDeeVpS0q9QvxDQ=="/>
+    </item>
+    <item>
       <title>Version 2.15.2</title>
       <pubDate>Sat, 26 Dec 2026 12:51:24 +0700</pubDate>
       <sparkle:version>55</sparkle:version>

@@ -1,5 +1,14 @@
 # CHANGELOG — WATER IMAGE GENERATOR
 
+## 2.16.0 (build 56) — 2027-01-02
+
+- **Tiết kiệm lượt tạo ảnh** (mục 2. Thiết lập → Tiết kiệm lượt), 3 mức: **Hơi tiết kiệm** (giữ tối đa 75% shot), **Tiết kiệm trung bình** (50%), **Cực tiết kiệm** (30%). Mặc định tắt.
+  - Ưu tiên giữ shot có số liệu, rồi shot phức tạp / khó tìm tư liệu; loại trước các cảnh chung chung dễ tìm video (người đi đường, văn phòng, gõ máy tính, họp…).
+  - App tự phân tích trên máy, không tốn lượt AI. Shot bị loại chỉ bỏ tick và ghi lý do; tick lại từng shot hoặc bấm **Tick lại shot đã loại** nếu còn lượt.
+- **Sửa ảnh bị lạc sang Trung Quốc:** trước đây prompt nào cũng kèm luật cờ Trung Quốc và ví dụ Đài Loan, kể cả tin châu Âu, nên AI dễ vẽ luôn cờ và người Trung Quốc. Nay luật này chỉ gửi khi bản tin có liên quan Trung Quốc. Mọi prompt có thêm luật: người, kiến trúc, quốc kỳ phải đúng nước trong tin. Prompt lưu trong app không bị sửa.
+
+Tải về: https://github.com/Water-dev-AI/App-Updates/releases/tag/water-image-generator-v2.16.0
+
 ## 2.15.2 (build 55) — 2026-12-26
 
 - **Quay lại như 2.15.0** (hết lượt hôm 26/12 là do dùng Codex tạo ảnh song song, không phải do prompt):
