@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sparkle appcast cho WATER SLIDEPAD. Bản mới nhất đặt TRÊN CÙNG. Được cập nhật tự động bởi
+     GitHub Actions của repo Claude-Project-all (projects/water-slidepad). Không sửa tay chữ ký/length. -->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>WATER SLIDEPAD</title>
+    <item>
+      <title>Version 0.1.0</title>
+      <pubDate>Sat, 02 Jan 2027 17:18:33 +0700</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Bản đầu: thanh web trượt từ cạnh màn hình, mở bằng F3 hoặc rê chuột vào cạnh.</li>
+<li>Trang đã mở được giữ nguyên, chỉ tải lại khi bạn yêu cầu.</li>
+<li>Chọn màn hình cố định, cao hết màn hình, kéo mép để đổi độ rộng.</li>
+<li>Chế độ chỉ xem từng trang: copy được, không sửa được.</li>
+<li>Link mở ở trình duyệt ngoài.</li>
+<li>Phím tắt giống Slidepad, đổi được trong Cài đặt.</li>
+<li>Tự cập nhật bật sẵn (tắt được trong Cài đặt).</li>
+</ul>]]></description>
+      <enclosure
+        url="https://github.com/Water-dev-AI/App-Updates/releases/download/water-slidepad-v0.1.0/water-slidepad-0.1.0.zip"
+        length="2933860"
+        type="application/octet-stream"
+        sparkle:edSignature="1XMW+JBQR+p2j1zLN0FiaTn/rxg9IVbLFoEB4UcP+1Phd0vz86XLeNFLXoZ1XfPE4R3+p0rVnNZyl5GXKbfPBw=="/>
+    </item>
+  </channel>
+</rss>

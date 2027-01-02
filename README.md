@@ -58,3 +58,4 @@ thư mục `GitHub-Backup/App-Updates/`. Script và hướng dẫn: `tools/googl
 | [water-fcp-backport](apps/water-fcp-backport/) | macOS 12+ (Intel + Apple Silicon) | 0.1.8 (9) | Sparkle 2 |
 | [water-window-restore](apps/water-window-restore/) | macOS 13+ (Apple Silicon) | 0.1.8 (9) | Sparkle 2 |
 | [muaesim-in](apps/muaesim-in/) | macOS 14+ (Apple Silicon + Intel) | 1.1.1 (102) | Sparkle 2 |
+| [water-slidepad](apps/water-slidepad/) | macOS 13+ (Universal) | 0.1.0 (1) | Sparkle 2 |
